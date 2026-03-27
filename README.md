@@ -1,161 +1,255 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Maximum%20Radikali&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full-Stack%20Developer%20%7C%20Python%20%7C%20JavaScript%20%7C%20Linux&descSize=18&descAlignY=52" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,11,20&height=200&section=header&text=Maximum%20Radikali&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Full-Stack%20Developer%20%E2%80%A2%20Python%20%E2%80%A2%20JavaScript%20%E2%80%A2%20Linux&descSize=16&descAlignY=55" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=70&lines=Full-Stack+Developer+%F0%9F%9A%80;Python+%7C+JavaScript+%7C+PHP+%7C+Bash;Building+Tools+That+Solve+Real+Problems)](https://github.com/maximumradikali)
+<br>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=100&lines=%F0%9F%94%A5+Full-Stack+Developer+%26+System+Admin;%F0%9F%90%8D+Python+%7C+%F0%9F%9F%A8+JavaScript+%7C+%F0%9F%90%98+PHP+%7C+%F0%9F%90%A7+Bash;%F0%9F%9A%80+Building+Tools+That+Solve+Real+Problems)](https://github.com/maximumradikali)
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=maximumradikali&color=70A5FD&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
+&nbsp;&nbsp;
+<a href="https://github.com/maximumradikali?tab=followers"><img src="https://img.shields.io/github/followers/maximumradikali?style=for-the-badge&color=70A5FD&labelColor=1a1b27&logo=github" alt="Followers"/></a>
+&nbsp;&nbsp;
+<a href="https://github.com/maximumradikali?tab=repositories"><img src="https://img.shields.io/badge/Repos-3-70A5FD?style=for-the-badge&labelColor=1a1b27&logo=github" alt="Repos"/></a>
 
 </div>
 
----
+<br>
 
-## 🧑‍💻 About Me
+## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> About Me
+
+<img align="right" alt="Coding" width="320" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
 ```python
 class MaximumRadikali:
     def __init__(self):
-        self.role = "Full-Stack Developer"
+        self.role      = "Full-Stack Developer & SysAdmin"
         self.languages = ["Python", "JavaScript", "PHP", "Bash"]
-        self.frontend = ["React", "HTML5", "CSS3", "Tailwind CSS"]
-        self.backend = ["FastAPI", "Django", "Flask", "Node.js", "Express"]
-        self.databases = ["PostgreSQL", "MySQL", "MongoDB", "Redis"]
-        self.devops = ["Linux", "Docker", "Nginx", "Git"]
-        self.interests = ["Network Tools", "Automation", "Open Source"]
+        self.frontend  = ["React", "Tailwind CSS", "Bootstrap"]
+        self.backend   = ["FastAPI", "Django", "Flask",
+                          "Node.js", "Express"]
+        self.databases = ["PostgreSQL", "MySQL", "MongoDB",
+                          "Redis", "SQLite"]
+        self.devops    = ["Linux", "Docker", "Nginx", "Git"]
+        self.tools     = ["SSH Tunneling", "Proxy Workflows",
+                          "Network Automation"]
 
-    def say_hi(self):
-        print("Thanks for dropping by! Let's build something great together.")
+    def motto(self):
+        return "Code it. Ship it. Automate it. 🚀"
 
 me = MaximumRadikali()
-me.say_hi()
+print(me.motto())
 ```
 
----
+<br clear="right"/>
 
-## 🛠️ Tech Stack
+> 🔭 Currently working on **open-source networking & automation tools**
+> 
+> 🐧 Linux enthusiast & system administrator
+> 
+> 💡 Love automating everything with Python & Bash
+> 
+> 🤝 Open to collaborations on interesting projects
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-### Backend & Frameworks
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-
-### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-### DevOps & Tools
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<br>
 
 ---
+
+<br>
+
+## 🛠️ Tech Stack & Tools
+
+<div align="center">
+
+### 💻 Languages
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=python,javascript,php,bash,html,css&theme=dark&perline=6" alt="Languages"/>
+</a>
+
+<br><br>
+
+### 🎨 Frontend
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,nextjs,vite&theme=dark&perline=5" alt="Frontend"/>
+</a>
+
+<br><br>
+
+### ⚙️ Backend & Frameworks
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=fastapi,django,flask,nodejs,express&theme=dark&perline=5" alt="Backend"/>
+</a>
+
+<br><br>
+
+### 🗄️ Databases
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite&theme=dark&perline=5" alt="Databases"/>
+</a>
+
+<br><br>
+
+### 🔧 DevOps & Tools
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=linux,docker,nginx,git,github,vscode&theme=dark&perline=6" alt="DevOps"/>
+</a>
+
+</div>
+
+<br>
+
+---
+
+<br>
 
 ## 🚀 Featured Projects
 
 <div align="center">
 
-[![WinShtp](https://github-readme-stats.vercel.app/api/pin/?username=maximumradikali&repo=WinShtp&theme=tokyonight&hide_border=true)](https://github.com/maximumradikali/WinShtp)
-[![rdp2021](https://github-readme-stats.vercel.app/api/pin/?username=maximumradikali&repo=rdp2021&theme=tokyonight&hide_border=true)](https://github.com/maximumradikali/rdp2021)
+<a href="https://github.com/maximumradikali/WinShtp">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=maximumradikali&repo=WinShtp&theme=tokyonight&hide_border=true&border_radius=15&bg_color=1a1b27" width="47%" alt="WinShtp"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/maximumradikali/rdp2021">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=maximumradikali&repo=rdp2021&theme=tokyonight&hide_border=true&border_radius=15&bg_color=1a1b27" width="47%" alt="rdp2021"/>
+</a>
 
 </div>
 
+<br>
+
+| Project | Description | Tech |
+|---------|-------------|------|
+| [**WinShtp**](https://github.com/maximumradikali/WinShtp) | SSH Tunnel Client on Windows with Proxy & Tun Mode | `Python` `SSH` `Networking` |
+| [**rdp2021**](https://github.com/maximumradikali/rdp2021) | Windows & Remote Access Tooling | `Windows` `RDP` |
+
+<br>
+
 ---
+
+<br>
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=maximumradikali&show_icons=true&hide_border=true&theme=tokyonight&count_private=true&include_all_commits=true" width="48%" alt="GitHub Stats"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=maximumradikali&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Streak"/>
+<img src="https://github-readme-stats.vercel.app/api?username=maximumradikali&show_icons=true&hide_border=true&theme=tokyonight&count_private=true&include_all_commits=true&border_radius=15&bg_color=1a1b27&icon_color=70A5FD&title_color=70A5FD" width="49%" alt="GitHub Stats"/>
+<img src="https://streak-stats.demolab.com?user=maximumradikali&theme=tokyonight&hide_border=true&border_radius=15&background=1a1b27&ring=70A5FD&fire=FF6347&currStreakLabel=70A5FD" width="49%" alt="GitHub Streak"/>
 
 </div>
+
+<br>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maximumradikali&layout=donut-vertical&theme=tokyonight&hide_border=true&langs_count=8" width="38%" alt="Top Languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maximumradikali&layout=donut&theme=tokyonight&hide_border=true&border_radius=15&bg_color=1a1b27&title_color=70A5FD&langs_count=8" width="40%" alt="Top Languages"/>
 
 </div>
 
+<br>
+
 ---
 
-## 📈 Contribution Graph
+<br>
+
+## 📈 Activity
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=maximumradikali&theme=tokyo-night&hide_border=true&area=true)](https://github.com/maximumradikali)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=maximumradikali&theme=tokyo-night&hide_border=true&area=true&bg_color=1a1b27&color=70A5FD&line=70A5FD&point=FF6347)](https://github.com/maximumradikali)
 
 </div>
 
+<br>
+
 ---
+
+<br>
 
 ## 🏆 GitHub Trophies
 
 <div align="center">
 
-[![Trophies](https://github-profile-trophy.vercel.app/?username=maximumradikali&theme=tokyonight&no-frame=true&no-bg=true&column=7)](https://github.com/maximumradikali)
+[![Trophies](https://github-profile-trophy.vercel.app/?username=maximumradikali&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10)](https://github.com/maximumradikali)
 
 </div>
 
+<br>
+
 ---
 
-## 🐍 Contribution Snake
+<br>
+
+## 💭 Dev Quote
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maximumradikali/maximumradikali/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maximumradikali/maximumradikali/output/github-snake.svg" />
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/maximumradikali/maximumradikali/output/github-snake.svg" />
-</picture>
+[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=true)](https://github.com/maximumradikali)
 
 </div>
 
----
-
-## ⚡ Quick Facts
-
-- 🔭 Currently working on **open-source networking tools**
-- 🌱 Always exploring new frameworks and technologies
-- 💡 Love automating repetitive tasks with Python & Bash
-- 🐧 Linux enthusiast & system administrator
-- 🌐 Full-stack developer with a passion for clean APIs
-- 🤝 Open to collaborations on interesting projects
+<br>
 
 ---
+
+<br>
 
 <div align="center">
 
-### 📫 Connect with me
-
-[![GitHub](https://img.shields.io/badge/GitHub-maximumradikali-181717?style=for-the-badge&logo=github)](https://github.com/maximumradikali)
+### ⚡ What I Bring to the Table
 
 </div>
 
+<br>
+
+<table align="center">
+<tr>
+<td align="center" width="200">
+<img src="https://img.shields.io/badge/🌐-Full--Stack-70A5FD?style=flat-square&labelColor=1a1b27" /><br>
+<b>Full-Stack Dev</b><br>
+<sub>React · Django · FastAPI · Node.js</sub>
+</td>
+<td align="center" width="200">
+<img src="https://img.shields.io/badge/🐍-Python-70A5FD?style=flat-square&labelColor=1a1b27" /><br>
+<b>Python Expert</b><br>
+<sub>Automation · APIs · Scripting</sub>
+</td>
+<td align="center" width="200">
+<img src="https://img.shields.io/badge/🐧-Linux-70A5FD?style=flat-square&labelColor=1a1b27" /><br>
+<b>SysAdmin</b><br>
+<sub>Linux · Bash · Docker · Nginx</sub>
+</td>
+<td align="center" width="200">
+<img src="https://img.shields.io/badge/🔐-Networking-70A5FD?style=flat-square&labelColor=1a1b27" /><br>
+<b>Network Tools</b><br>
+<sub>SSH · Proxy · Tunneling</sub>
+</td>
+</tr>
+</table>
+
+<br>
+
 ---
+
+<br>
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=maximumradikali&color=6C63FF&style=for-the-badge&label=PROFILE+VIEWS)
+### 📫 Let's Connect
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+<br>
+
+[![GitHub](https://img.shields.io/badge/GitHub-maximumradikali-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/maximumradikali)
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
 
 </div>
