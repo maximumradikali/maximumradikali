@@ -70,12 +70,10 @@ class MaximumRadikali:
 | Project | Description | Stack | Status |
 | --- | --- | --- | --- |
 | [WinShtp](https://github.com/maximumradikali/WinShtp) | SSH tunnel client for Windows with proxy and tun mode support | Python, SSH, Networking | Public |
-| [rdp2021](https://github.com/maximumradikali/rdp2021) | Windows and remote access related tooling | Windows, RDP | Public |
 
 <div align="center">
 
 <a href="https://github.com/maximumradikali/WinShtp"><img src="https://img.shields.io/github/stars/maximumradikali/WinShtp?style=for-the-badge&label=WinShtp%20Stars&color=70A5FD&labelColor=1a1b27" alt="WinShtp stars"/></a>
-<a href="https://github.com/maximumradikali/rdp2021"><img src="https://img.shields.io/github/stars/maximumradikali/rdp2021?style=for-the-badge&label=rdp2021%20Stars&color=70A5FD&labelColor=1a1b27" alt="rdp2021 stars"/></a>
 
 </div>
 
